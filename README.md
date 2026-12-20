@@ -1,4 +1,8 @@
-# تطبيق أنجِزْ (Anjiz) — مشروع أندرويد جاهز لاستخراج APK
+<p align="center">
+  <img src="logo.svg" width="160" alt="شعار أنجز" />
+</p>
+
+# تطبيق أنجز (Anjiz) — مشروع أندرويد جاهز لاستخراج APK
 
 هذا المشروع مبني بلغة **Kotlin + Jetpack Compose** ومجهّز بملف **GitHub Actions** لبناء ملف **`app-debug.apk`** سحابياً تلقائياً دون الحاجة لتثبيت Android Studio.
 
