@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    
+    <radialGradient id="bg-grad" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#1B2234" />
+      <stop offset="60%" stop-color="#121622" />
+      <stop offset="100%" stop-color="#0B0D15" />
+    </radialGradient>
+    
+    <linearGradient id="border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF9E00" />
+      <stop offset="35%" stop-color="#FF5500" />
+      <stop offset="70%" stop-color="#E62E00" />
+      <stop offset="100%" stop-color="#801A00" />
+    </linearGradient>
+
+    
+    <linearGradient id="lightning-grad" x1="15%" y1="20%" x2="70%" y2="80%">
+      <stop offset="0%" stop-color="#FFD700" />
+      <stop offset="35%" stop-color="#FF8800" />
+      <stop offset="70%" stop-color="#FF3300" />
+      <stop offset="100%" stop-color="#D6001C" />
+    </linearGradient>
+
+    <linearGradient id="check-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE040" />
+      <stop offset="50%" stop-color="#FF7A00" />
+      <stop offset="100%" stop-color="#E61A00" />
+    </linearGradient>
+
+    <linearGradient id="wing-grad" x1="30%" y1="20%" x2="90%" y2="70%">
+      <stop offset="0%" stop-color="#FFD700" />
+      <stop offset="40%" stop-color="#FF8000" />
+      <stop offset="75%" stop-color="#E61A00" />
+      <stop offset="100%" stop-color="#A60014" />
+    </linearGradient>
+
+    <linearGradient id="wing-top-grad" x1="10%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#FFEA66" />
+      <stop offset="45%" stop-color="#FF9500" />
+      <stop offset="100%" stop-color="#E01000" />
+    </linearGradient>
+
+    
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  
+  <rect x="42" y="42" width="428" height="428" rx="116" fill="url(#bg-grad)" />
+  
+  
+  <rect x="42" y="42" width="428" height="428" rx="116" fill="none" stroke="url(#border-grad)" stroke-width="5" opacity="0.95" />
+  <rect x="42" y="42" width="428" height="428" rx="116" fill="none" stroke="#FF7700" stroke-width="2" opacity="0.4" filter="url(#glow)" />
+
+  
+  <g transform="translate(10, -5)">
+    
+    <path d="M 185,340 C 220,315 250,305 295,312 C 265,335 210,350 185,340 Z" fill="#E62E00" opacity="0.8" />
+    <path d="M 215,355 C 240,335 270,330 290,334 C 265,352 235,360 215,355 Z" fill="#FF5500" opacity="0.6" />
+
+    
+    <path d="M 228,145 L 132,274 L 202,274 L 138,382 L 248,252 L 190,252 L 242,145 Z" fill="url(#lightning-grad)" filter="url(#glow)" />
+    
+    
+    <path d="M 224,152 L 142,268 L 194,268 L 155,355 L 238,256 L 194,256 L 235,152 Z" fill="#FFF4B8" opacity="0.55" />
+
+    
+    <path d="M 223,205 L 246,242 L 326,145 L 306,140 L 245,225 L 233,205 Z" fill="url(#check-grad)" />
+
+    
+    <path d="M 235,250 C 285,200 325,160 380,150 C 382,154 380,165 372,175 C 350,195 315,225 255,270 C 245,262 240,256 235,250 Z" fill="url(#wing-top-grad)" />
+
+    
+    <path d="M 240,270 C 295,225 335,195 375,190 C 377,196 374,205 365,215 C 340,240 300,270 250,300 C 245,290 242,280 240,270 Z" fill="url(#wing-grad)" />
+
+    
+    <path d="M 245,292 C 295,255 335,230 368,230 C 370,235 367,243 358,252 C 333,275 295,302 250,322 C 247,312 245,302 245,292 Z" fill="url(#wing-grad)" />
+
+    
+    <path d="M 252,310 C 295,278 330,260 358,265 C 360,270 355,278 345,286 C 325,305 290,325 252,338 C 250,328 251,318 252,310 Z" fill="url(#wing-grad)" />
+
+    
+    <path d="M 260,325 C 295,300 325,290 345,295 C 347,300 342,306 332,315 C 315,330 288,342 258,350 C 257,342 258,333 260,325 Z" fill="url(#wing-grad)" />
+
+    
+    <path d="M 195,252 C 230,245 255,260 260,275 C 250,295 220,310 195,252 Z" fill="url(#wing-grad)" />
+  </g>
+</svg>
